@@ -1,0 +1,3 @@
+interface:
+  display_name: "Code Comments"
+  short_description: "Code that needs no comments; delete the rest"
